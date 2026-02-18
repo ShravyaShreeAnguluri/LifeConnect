@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- float_animation_slow.xml -->
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <translate
+        android:fromYDelta="0dp"
+        android:toYDelta="-15dp"
+        android:duration="6000"
+        android:repeatCount="infinite"
+        android:repeatMode="reverse" />
+    <alpha
+        android:fromAlpha="0.03"
+        android:toAlpha="0.12"
+        android:duration="6000"
+        android:repeatCount="infinite"
+        android:repeatMode="reverse" />
+</set>

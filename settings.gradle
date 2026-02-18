@@ -1,0 +1,3 @@
+
+rootProject.name = "BloodDonorApp"
+include ':app'

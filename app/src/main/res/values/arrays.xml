@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Blood Group Array -->
+    <string-array name="Blood_Group">
+        <item>Select Blood Group</item>
+        <item>A+</item>
+        <item>A-</item>
+        <item>B+</item>
+        <item>B-</item>
+        <item>AB+</item>
+        <item>AB-</item>
+        <item>O+</item>
+        <item>O-</item>
+    </string-array>
+
+    <!-- Priority Levels Array -->
+    <string-array name="priority_levels">
+        <item>Select Priority</item>
+        <item>Urgent</item>
+        <item>High</item>
+        <item>Normal</item>
+        <item>Low</item>
+    </string-array>
+
+    <!-- Division List (kept for compatibility) -->
+    <string-array name="division_list">
+        <item>Select Division</item>
+        <item>Visakhapatnam</item>
+        <item>East Godavari</item>
+        <item>West Godavari</item>
+        <item>Krishna</item>
+        <item>Guntur</item>
+        <item>Prakasam</item>
+        <item>Nellore</item>
+        <item>Kadapa</item>
+        <item>Kurnool</item>
+        <item>Anantapur</item>
+        <item>Chittoor</item>
+        <item>Srikakulam</item>
+        <item>Vizianagaram</item>
+    </string-array>
+</resources>

@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/red_button_bg"
+    tools:context=".activities.ProfileActivity">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Subtle gradient overlay for depth -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/subtle_gradient"
+            android:alpha="0.4" />
+
+        <!-- Main Content -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="32dp">
+
+            <!-- Enhanced Logo Container (same as LoginActivity) -->
+            <FrameLayout
+                android:id="@+id/logo_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="?attr/actionBarSize"
+                android:layout_marginBottom="20dp">
+
+                <View
+                    android:layout_width="170dp"
+                    android:layout_height="170dp"
+                    android:background="@drawable/circle"
+                    android:alpha="0.15"
+                    android:layout_gravity="center" />
+
+                <View
+                    android:layout_width="160dp"
+                    android:layout_height="160dp"
+                    android:background="@drawable/circle"
+                    android:alpha="0.25"
+                    android:layout_gravity="center" />
+
+                <View
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:background="@drawable/circle"
+                    android:alpha="0.35"
+                    android:layout_gravity="center" />
+
+                <ImageView
+                    android:id="@+id/image_logo"
+                    android:layout_width="155dp"
+                    android:layout_height="155dp"
+                    android:layout_gravity="center"
+                    android:elevation="12dp"
+                    android:src="@drawable/blood_bank_icon_round" />
+            </FrameLayout>
+
+            <!-- Full Name Input -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/premium_input_field"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="18dp"
+                android:layout_marginHorizontal="8dp">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/ic_person"
+                    android:tint="@android:color/white"
+                    android:layout_marginEnd="14dp"
+                    android:alpha="0.9" />
+
+                <EditText
+                    android:id="@+id/input_fullName"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"
+                    android:hint="@string/displayName"
+                    android:inputType="textPersonName"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#C0FFFFFF"
+                    android:background="@android:color/transparent"
+                    android:paddingTop="0dp"
+                    android:paddingBottom="0dp"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:textSize="17sp"
+                    android:fontFamily="sans-serif-medium" />
+            </LinearLayout>
+
+            <!-- Gender Spinner -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/premium_input_field"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="18dp"
+                android:layout_marginHorizontal="8dp">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/ic_person"
+                    android:tint="@android:color/white"
+                    android:layout_marginEnd="14dp"
+                    android:alpha="0.9" />
+
+                <Spinner
+                    android:id="@+id/gender"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"
+                    android:entries="@array/gender"
+                    android:background="@android:color/transparent"
+                    android:paddingTop="0dp"
+                    android:paddingBottom="0dp"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp" />
+            </LinearLayout>
+
+            <!-- Blood Group Spinner -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/premium_input_field"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="18dp"
+                android:layout_marginHorizontal="8dp">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/ic_blood"
+                    android:tint="@android:color/white"
+                    android:layout_marginEnd="14dp"
+                    android:alpha="0.9" />
+
+                <Spinner
+                    android:id="@+id/inputBloodGroup"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"
+                    android:entries="@array/Blood_Group"
+                    android:background="@android:color/transparent"
+                    android:paddingTop="0dp"
+                    android:paddingBottom="0dp"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp" />
+            </LinearLayout>
+
+            <!-- Mobile Input -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/premium_input_field"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="18dp"
+                android:layout_marginHorizontal="8dp">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/ic_phone"
+                    android:tint="@android:color/white"
+                    android:layout_marginEnd="14dp"
+                    android:alpha="0.9" />
+
+                <EditText
+                    android:id="@+id/inputMobile"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"
+                    android:hint="@string/mobile"
+                    android:inputType="phone"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#C0FFFFFF"
+                    android:background="@android:color/transparent"
+                    android:paddingTop="0dp"
+                    android:paddingBottom="0dp"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:textSize="17sp"
+                    android:fontFamily="sans-serif-medium" />
+            </LinearLayout>
+
+            <!-- Address Input -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/premium_input_field"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="18dp"
+                android:layout_marginHorizontal="8dp">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/ic_home"
+                    android:tint="@android:color/white"
+                    android:layout_marginEnd="14dp"
+                    android:alpha="0.9" />
+
+                <EditText
+                    android:id="@+id/inputAddress"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"
+                    android:hint="@string/userAddress"
+                    android:inputType="textPostalAddress"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#C0FFFFFF"
+                    android:background="@android:color/transparent"
+                    android:paddingTop="0dp"
+                    android:paddingBottom="0dp"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:textSize="17sp"
+                    android:fontFamily="sans-serif-medium" />
+            </LinearLayout>
+
+            <!-- Division Spinner -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/premium_input_field"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="18dp"
+                android:layout_marginHorizontal="8dp">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/ic_location_city"
+                    android:tint="@android:color/white"
+                    android:layout_marginEnd="14dp"
+                    android:alpha="0.9" />
+
+                <Spinner
+                    android:id="@+id/inputDivision"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"
+                    android:entries="@array/division_list"
+                    android:background="@android:color/transparent"
+                    android:paddingTop="0dp"
+                    android:paddingBottom="0dp"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp" />
+            </LinearLayout>
+
+            <!-- Email Input -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/premium_input_field"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="18dp"
+                android:layout_marginHorizontal="8dp">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/ic_email"
+                    android:tint="@android:color/white"
+                    android:layout_marginEnd="14dp"
+                    android:alpha="0.9" />
+
+                <EditText
+                    android:id="@+id/input_userEmail"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"
+                    android:hint="@string/prompt_email"
+                    android:inputType="textEmailAddress"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#C0FFFFFF"
+                    android:background="@android:color/transparent"
+                    android:paddingTop="0dp"
+                    android:paddingBottom="0dp"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:textSize="17sp"
+                    android:fontFamily="sans-serif-medium" />
+            </LinearLayout>
+
+            <!-- Password Input -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/premium_input_field"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="18dp"
+                android:layout_marginHorizontal="8dp">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/ic_lock"
+                    android:tint="@android:color/white"
+                    android:layout_marginEnd="14dp"
+                    android:alpha="0.9" />
+
+                <EditText
+                    android:id="@+id/input_password"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"
+                    android:hint="@string/prompt_password"
+                    android:inputType="textPassword"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#C0FFFFFF"
+                    android:background="@android:color/transparent"
+                    android:paddingTop="0dp"
+                    android:paddingBottom="0dp"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:textSize="17sp"
+                    android:fontFamily="sans-serif-medium" />
+            </LinearLayout>
+
+            <!-- Confirm Password Input -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/premium_input_field"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="24dp"
+                android:layout_marginHorizontal="8dp">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/ic_lock_outline"
+                    android:tint="@android:color/white"
+                    android:layout_marginEnd="14dp"
+                    android:alpha="0.9" />
+
+                <EditText
+                    android:id="@+id/input_password_confirm"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"
+                    android:hint="@string/prompt_confirm_password"
+                    android:inputType="textPassword"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#C0FFFFFF"
+                    android:background="@android:color/transparent"
+                    android:paddingTop="0dp"
+                    android:paddingBottom="0dp"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:textSize="17sp"
+                    android:fontFamily="sans-serif-medium" />
+            </LinearLayout>
+
+            <!-- Donor CheckBox -->
+            <CheckBox
+                android:id="@+id/checkbox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mark this to be a donor"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="24dp"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif-medium" />
+
+            <!-- Enhanced Register Button (same style as LoginActivity) -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp">
+
+                <!-- Button shadow -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="72dp"
+                    android:background="@drawable/button_shadow"
+                    android:layout_marginTop="3dp"
+                    android:alpha="0.4" />
+
+                <Button
+                    android:id="@+id/button_register"
+                    android:layout_width="match_parent"
+                    android:layout_height="68dp"
+                    android:text="@string/signup"
+                    android:textAllCaps="false"
+                    android:textStyle="bold"
+                    android:textSize="20sp"
+                    android:background="@drawable/enhanced_signin_btn"
+                    android:textColor="@android:color/white"
+                    android:elevation="8dp"
+                    android:fontFamily="sans-serif-black" />
+            </FrameLayout>
+
+            <!-- Subtle decorative elements (same as LoginActivity) -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="20dp">
+
+                <View
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:background="@drawable/small_dot"
+                    android:alpha="0.3"
+                    android:layout_marginEnd="6dp" />
+
+                <View
+                    android:layout_width="4dp"
+                    android:layout_height="4dp"
+                    android:background="@drawable/small_dot"
+                    android:alpha="0.4"
+                    android:layout_marginEnd="6dp" />
+
+                <View
+                    android:layout_width="2dp"
+                    android:layout_height="2dp"
+                    android:background="@drawable/small_dot"
+                    android:alpha="0.5" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Very subtle floating particles (same as LoginActivity) -->
+        <View
+            android:id="@+id/particle_1"
+            android:layout_width="2dp"
+            android:layout_height="2dp"
+            android:background="@drawable/small_dot"
+            android:layout_gravity="top|end"
+            android:layout_marginTop="150dp"
+            android:layout_marginEnd="60dp"
+            android:alpha="0.3" />
+
+        <View
+            android:id="@+id/particle_2"
+            android:layout_width="3dp"
+            android:layout_height="3dp"
+            android:background="@drawable/small_dot"
+            android:layout_gravity="center|start"
+            android:layout_marginStart="40dp"
+            android:layout_marginTop="-50dp"
+            android:alpha="0.25" />
+
+        <View
+            android:id="@+id/particle_3"
+            android:layout_width="2dp"
+            android:layout_height="2dp"
+            android:background="@drawable/small_dot"
+            android:layout_gravity="bottom|start"
+            android:layout_marginBottom="250dp"
+            android:layout_marginStart="80dp"
+            android:alpha="0.35" />
+
+        <View
+            android:id="@+id/particle_4"
+            android:layout_width="1dp"
+            android:layout_height="1dp"
+            android:background="@drawable/small_dot"
+            android:layout_gravity="bottom|end"
+            android:layout_marginBottom="180dp"
+            android:layout_marginEnd="100dp"
+            android:alpha="0.2" />
+    </FrameLayout>
+</ScrollView>

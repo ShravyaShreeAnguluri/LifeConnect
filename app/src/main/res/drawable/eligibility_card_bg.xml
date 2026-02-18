@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Left red border -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#d32f2f"/> <!-- red -->
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+
+    <!-- Main card background -->
+    <item android:left="4dp"> <!-- shifts content right by border width -->
+        <shape android:shape="rectangle">
+            <solid android:color="#faf7f9"/> <!-- your background -->
+            <corners android:radius="8dp"/>
+            <stroke android:width="1dp" android:color="#ffcc80"/> <!-- optional outline -->
+        </shape>
+    </item>
+
+</layer-list>

@@ -1,0 +1,37 @@
+<!-- ic_hospital_simple.xml - Add to res/drawable -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Hospital building -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M12,3L4,9V21H20V9L12,3Z" />
+
+    <!-- Roof -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M12,3L4,9H20L12,3Z" />
+
+    <!-- Medical cross - white background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M9,11H15V17H9V11Z" />
+
+    <!-- Medical cross - red cross -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M11,9H13V19H11V9ZM8,13H16V15H8V13Z" />
+
+    <!-- Hospital entrance -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,18H14V21H10V18Z" />
+
+    <!-- Small windows -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M6,12H8V13H6V12ZM16,12H18V13H16V12ZM6,15H8V16H6V15ZM16,15H18V16H16V15Z" />
+</vector>

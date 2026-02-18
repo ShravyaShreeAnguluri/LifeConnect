@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "165181260421",
+    "firebase_url": "https://blooddonor-4c5e1-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "blooddonor-4c5e1",
+    "storage_bucket": "blooddonor-4c5e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165181260421:android:088f3a12e701da33fa5fec",
+        "android_client_info": {
+          "package_name": "com.shravya.blooddonorapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS2NBacqUU7pucLRkx8OGVkyTESBUlgBk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

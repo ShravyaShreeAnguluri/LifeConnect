@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/home"
+            android:icon="@drawable/home"
+            android:title="Home" />
+
+        <item
+            android:id="@+id/userprofile"
+            android:icon="@drawable/person"
+            android:title="Profile" />
+
+        <item
+            android:id="@+id/blood_storage"
+            android:icon="@drawable/blood"
+            android:title="Find Blood Donor" />
+
+        <item
+            android:id="@+id/nearby_hospital"
+            android:icon="@drawable/ic_hospital"
+            android:title="Find nearest Hospitals" />
+
+        <item
+            android:id="@+id/logout"
+            android:icon="@drawable/logout"
+            android:title="Log out" />
+    </group>
+</menu>
